@@ -1,10 +1,10 @@
-# 🧠 DocuMind — RAG-Powered Document Q&A System
+# DocuMind — RAG-Powered Document Q&A System
 
 A full stack Retrieval-Augmented Generation (RAG) system. Upload a PDF or paste text, and ask natural language questions — DocuMind retrieves the most relevant chunks and generates precise answers.
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 User Question
@@ -22,24 +22,24 @@ User Question
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 📄 PDF & TXT Upload | Drag-and-drop or click to upload |
-| 📝 Paste Text | Directly paste document content |
-| 🔵 Mock Mode | No API key needed — deterministic embeddings + keyword answers |
-| 🟢 Real Mode | OpenAI embeddings + GPT-3.5-turbo answers |
-| ✂️ Smart Chunking | Sentence-aware chunking with configurable overlap |
-| 🗂️ FAISS Indexing | Inner-product FAISS index with NumPy fallback |
-| 🔍 Semantic Retrieval | Top-K chunk retrieval with similarity scores |
-| ⚡ Query Cache | MD5-keyed in-memory cache — instant repeated queries |
-| 📊 Pipeline Visualizer | Live step-by-step pipeline progress in the UI |
-| 📚 Document Manager | List, query, and delete ingested documents |
+|  PDF & TXT Upload | Drag-and-drop or click to upload |
+|  Paste Text | Directly paste document content |
+|  Mock Mode | No API key needed — deterministic embeddings + keyword answers |
+|  Real Mode | OpenAI embeddings + GPT-3.5-turbo answers |
+|  Smart Chunking | Sentence-aware chunking with configurable overlap |
+|  FAISS Indexing | Inner-product FAISS index with NumPy fallback |
+|  Semantic Retrieval | Top-K chunk retrieval with similarity scores |
+|  Query Cache | MD5-keyed in-memory cache — instant repeated queries |
+|  Pipeline Visualizer | Live step-by-step pipeline progress in the UI |
+|  Document Manager | List, query, and delete ingested documents |
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology |
 |---|---|
@@ -54,7 +54,7 @@ User Question
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone
 ```bash
@@ -82,7 +82,7 @@ App: `http://localhost:3000`
 
 ---
 
-## 📡 API Endpoints
+##  API Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -97,7 +97,7 @@ App: `http://localhost:3000`
 
 ---
 
-## 🔵 Mock vs 🟢 Real Mode
+## Mock vs Real Mode
 
 **Mock Mode** (no API key):
 - Embeddings: Deterministic character-frequency vectors
@@ -111,12 +111,12 @@ App: `http://localhost:3000`
 
 ---
 
-## 👩‍💻 Author
+##  Author
 
 **Nithiasri S** — [LinkedIn](https://www.linkedin.com/in/nithiasrisaravanan) · [GitHub](https://github.com/Nithiasrisaravanan)
 
 ---
 
-## 📄 License
+##  License
 
 MIT
